@@ -84,3 +84,5 @@ document.addEventListener("DOMContentLoaded", () => {
   // Initialize app
   fetchActivities();
 });
+
+// Enhanced activity card rendering with participants list
